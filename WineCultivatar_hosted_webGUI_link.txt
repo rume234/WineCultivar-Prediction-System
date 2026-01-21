@@ -1,0 +1,7 @@
+Name: Elohor
+Matric Number: XXXXXXXX
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method: Pickle
+Live Hosted URL: https://your-app-link-here
+GitHub Repository Link: https://github.com/your-username/WineCultivar_Project
+

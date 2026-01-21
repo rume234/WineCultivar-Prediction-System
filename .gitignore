@@ -1,0 +1,23 @@
+# --- Python environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# --- Machine Learning files ---
+# Usually, we don't track large CSV datasets or the saved models if they are huge
+# Un-comment the next lines if you want to ignore them
+ *.csv
+*.pkl
+*.joblib
+
+# --- IDE specific ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Project specific ---
+# Ignore the OneDrive backup metadata if visible
+.sync
